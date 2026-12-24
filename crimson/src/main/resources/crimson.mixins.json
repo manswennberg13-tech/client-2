@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.crimson.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["ClientMixin", "EntityMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
