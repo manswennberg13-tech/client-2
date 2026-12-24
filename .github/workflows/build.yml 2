@@ -23,4 +23,3 @@ jobs:
         with:
           name: crimson
           path: '**/build/libs/*.jar'
-          
